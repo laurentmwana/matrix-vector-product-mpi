@@ -1,5 +1,3 @@
-Voici le fichier README.md complet et détaillé :
-
 # Produit Matrice-Vecteur avec MPI
 
 ## Table des matières
